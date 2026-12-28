@@ -51,6 +51,6 @@ python -m unittest discover -s tests -v
 
 The skill dictionary is limited; a missing keyword is not proof a skill is absent. Coverage is **not** a hiring score, applicant ranking, or job-outcome prediction. The app does not validate qualifications or job availability. Scan-only PDFs require OCR. Raw resume/job text is not intentionally stored on disk or transmitted by the optional coaching function. Use locally with authorized or synthetic documents. Don't commit personal resume information or API keys.
 
-**Maintainer: Yogesh Kamble** ([@yogesh-84](https://github.com/yogesh-84)).
+## Maintainer
 
-The previous application source credits **Sahil Shaikh**; original source attribution is retained. Verify reuse permissions before distributing modified code.
+**Yogesh Kamble** ([@yogesh-84](https://github.com/yogesh-84)).
