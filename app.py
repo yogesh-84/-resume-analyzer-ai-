@@ -83,4 +83,4 @@ if result:
             for item in advice[field]:
                 st.write("• " + item)
     st.download_button("Download PDF report", data=report_pdf(result, advice), file_name="resume-skill-profile.pdf", mime="application/pdf")
-st.caption("Original application credited to Sahil Shaikh. This version adds local matching and optional coaching.")
+st.caption("Maintained by Yogesh Kamble · Original source attribution in README.")
